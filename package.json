@@ -1,0 +1,11 @@
+{
+  "name": "m365-omp-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "dependencies": {
+    "@azure/msal-node": "^2.16.2",
+    "express": "^4.19.2"
+  }
+}

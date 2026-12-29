@@ -1,0 +1,10 @@
+providers:
+  m365-local:
+    baseUrl: http://127.0.0.1:8787/v1
+    api: openai-completions
+    apiKey: local
+    models:
+      - id: m365-copilot
+        name: Microsoft 365 Copilot (local proxy)
+        contextWindow: 32000
+        maxTokens: 8192
